@@ -1,0 +1,5 @@
+scenario,key_length,error_rate
+No Eavesdropper,128,0.015
+Intercept-Resend,128,0.250
+Photon-Number-Splitting,256,0.180
+Beam-Splitting,256,0.140

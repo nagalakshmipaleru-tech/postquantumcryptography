@@ -1,0 +1,9 @@
+{
+  "source": "qkd-sample",
+  "rows": [
+    { "scenario": "No Eavesdropper", "key_length": 128, "error_rate": 0.015 },
+    { "scenario": "Intercept-Resend", "key_length": 128, "error_rate": 0.25 },
+    { "scenario": "Photon-Number-Splitting", "key_length": 256, "error_rate": 0.18 },
+    { "scenario": "Beam-Splitting", "key_length": 256, "error_rate": 0.14 }
+  ]
+}
